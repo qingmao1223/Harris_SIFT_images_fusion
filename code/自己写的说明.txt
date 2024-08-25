@@ -1,0 +1,7 @@
+dataset文件夹：共322张训练集图片，30张测试集图像，都是配对的SPECT和MRI医学图像
+MRIpng和SPECTpng文件夹为原始的png图像
+MRIpng文件夹为MRI文件夹转换来的 位深度8（单通道）的后缀为.png的MRI图片
+SPECTpng文件夹为SPECT文件夹转换来的 位深度24（三通道的rgb图像）的后缀为.png的SPECT图片
+SPECTpng_Y为SPECTpng图像分解出来的SPECT图片的Y通道图片
+在做融合时，是使用SPECTpng_Y和MRIpng融合，得到融合后的Y通道图像，
+最后借助Matlab代码将融合后的Y通道图像和原始SPECTpng图像的U通道+V通道 三者融合，即得到最终融合图像
